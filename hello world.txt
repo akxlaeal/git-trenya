@@ -1,2 +1,4 @@
-print("hello world;")
+print("hello world!;")
 print("Hello Arthur;")
+print("Hello my dear friend;")
+print("Glad to see you;")
