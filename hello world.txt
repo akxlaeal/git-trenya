@@ -1,2 +1,2 @@
-print("hello world!")
-print("Hello Arthur")
+print("hello world;")
+print("Hello Arthur;")
